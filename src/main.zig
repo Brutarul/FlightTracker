@@ -1,5 +1,6 @@
 const std = @import("std");
 const zz = @import("zigzag");
+const client = @import("./api/client.zig");
 
 const Model = struct {
     origin: u8,
